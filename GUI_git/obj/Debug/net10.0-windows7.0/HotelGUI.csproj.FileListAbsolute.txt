@@ -1,0 +1,64 @@
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.exe
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.deps.json
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.runtimeconfig.json
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.pdb
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\BouncyCastle.Cryptography.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\Google.Protobuf.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\K4os.Compression.LZ4.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\K4os.Hash.xxHash.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\MySql.Data.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\ZstdSharp.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\pc\Desktop\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.AssemblyReference.cache
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelManagement.AdminDashboard.resources
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelManagement.AdminLoginForm.resources
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.GenerateResource.cache
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.AssemblyInfoInputs.cache
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.AssemblyInfo.cs
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.Up2Date
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.dll
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\refint\HotelGUI.dll
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.pdb
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.genruntimeconfig.cache
+C:\Users\pc\Desktop\GUI\obj\Debug\net10.0-windows7.0\ref\HotelGUI.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.exe
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.deps.json
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.runtimeconfig.json
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\HotelGUI.pdb
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\BouncyCastle.Cryptography.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\Google.Protobuf.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\K4os.Compression.LZ4.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\K4os.Compression.LZ4.Streams.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\K4os.Hash.xxHash.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\MySql.Data.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\ZstdSharp.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\comerr64.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\gssapi64.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\k5sprt64.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\krb5_64.dll
+D:\2.sem\oop lab\GUI\bin\Debug\net10.0-windows7.0\runtimes\win-x64\native\krbcc64.dll
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.AssemblyReference.cache
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelManagement.AdminDashboard.resources
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelManagement.AdminLoginForm.resources
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.GenerateResource.cache
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.GeneratedMSBuildEditorConfig.editorconfig
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.AssemblyInfoInputs.cache
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.AssemblyInfo.cs
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.CoreCompileInputs.cache
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.csproj.Up2Date
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.dll
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\refint\HotelGUI.dll
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.pdb
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelGUI.genruntimeconfig.cache
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\ref\HotelGUI.dll
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelManagement.CustomerDashboard.resources
+D:\2.sem\oop lab\GUI\obj\Debug\net10.0-windows7.0\HotelManagement.SignupForm.resources

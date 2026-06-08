@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2.sem\\oop lab\\GUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\bookingdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\bookingdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|D:\\2.sem\\oop lab\\GUI\\gui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|D:\\2.sem\\oop lab\\GUI\\gui\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\admindashboard.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\admindashboard.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|D:\\2.sem\\oop lab\\GUI\\gui\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\adminloginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\adminloginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\adminloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\adminloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|D:\\2.sem\\oop lab\\GUI\\gui\\adminloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\adminloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\roomdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\roomdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\gui\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:gui\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\hotelgui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:hotelgui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|d:\\2.sem\\oop lab\\gui\\hotelgui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A2E2813C-23C2-97D8-30B0-44CD5518D219}|HotelGUI.csproj|solutionrelative:hotelgui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingDL.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\BookingDL.cs",
+              "RelativeDocumentMoniker": "GUI\\BookingDL.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\BookingDL.cs",
+              "RelativeToolTip": "GUI\\BookingDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T09:44:22.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignupForm.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\SignupForm.cs",
+              "RelativeDocumentMoniker": "GUI\\SignupForm.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\SignupForm.cs",
+              "RelativeToolTip": "GUI\\SignupForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T06:09:20.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "GUI\\AdminDashboard.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "GUI\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T22:45:49.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerDashboard.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "GUI\\CustomerDashboard.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\CustomerDashboard.cs",
+              "RelativeToolTip": "GUI\\CustomerDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:28:54.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\Customer.cs",
+              "RelativeDocumentMoniker": "GUI\\Customer.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\Customer.cs",
+              "RelativeToolTip": "GUI\\Customer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA5wBQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:26:47.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDashboard.resx",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminDashboard.resx",
+              "RelativeDocumentMoniker": "GUI\\AdminDashboard.resx",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminDashboard.resx",
+              "RelativeToolTip": "GUI\\AdminDashboard.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-06-06T22:52:13.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "GUI\\AdminDashboard.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminDashboard.cs",
+              "RelativeToolTip": "GUI\\AdminDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T22:51:50.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SignupForm.cs [Design]",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\SignupForm.cs",
+              "RelativeDocumentMoniker": "GUI\\SignupForm.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\SignupForm.cs [Design]",
+              "RelativeToolTip": "GUI\\SignupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T04:24:30.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\Program.cs",
+              "RelativeDocumentMoniker": "GUI\\Program.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\Program.cs",
+              "RelativeToolTip": "GUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:29:32.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "GUI\\CustomerDashboard.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\CustomerDashboard.cs [Design]*",
+              "RelativeToolTip": "GUI\\CustomerDashboard.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:28:51.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminLoginForm.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminLoginForm.cs",
+              "RelativeDocumentMoniker": "GUI\\AdminLoginForm.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminLoginForm.cs",
+              "RelativeToolTip": "GUI\\AdminLoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T04:31:02.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminLoginForm.resx",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminLoginForm.resx",
+              "RelativeDocumentMoniker": "GUI\\AdminLoginForm.resx",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminLoginForm.resx",
+              "RelativeToolTip": "GUI\\AdminLoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-06-08T04:31:13.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminLoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminLoginForm.cs",
+              "RelativeDocumentMoniker": "GUI\\AdminLoginForm.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\AdminLoginForm.cs [Design]",
+              "RelativeToolTip": "GUI\\AdminLoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T22:43:40.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoomDL.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\RoomDL.cs",
+              "RelativeDocumentMoniker": "GUI\\RoomDL.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\RoomDL.cs",
+              "RelativeToolTip": "GUI\\RoomDL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:29:46.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\Room.cs",
+              "RelativeDocumentMoniker": "GUI\\Room.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\Room.cs",
+              "RelativeToolTip": "GUI\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:29:37.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\Booking.cs",
+              "RelativeDocumentMoniker": "GUI\\Booking.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\Booking.cs",
+              "RelativeToolTip": "GUI\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T02:25:58.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DB.cs",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\GUI\\DB.cs",
+              "RelativeDocumentMoniker": "GUI\\DB.cs",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\GUI\\DB.cs",
+              "RelativeToolTip": "GUI\\DB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T09:49:25.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HotelGUI.csproj",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\HotelGUI.csproj",
+              "RelativeDocumentMoniker": "HotelGUI.csproj",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\HotelGUI.csproj",
+              "RelativeToolTip": "HotelGUI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-06T22:45:36.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HotelGUI",
+              "DocumentMoniker": "D:\\2.sem\\oop lab\\GUI\\HotelGUI.csproj",
+              "RelativeDocumentMoniker": "HotelGUI.csproj",
+              "ToolTip": "D:\\2.sem\\oop lab\\GUI\\HotelGUI.csproj",
+              "RelativeToolTip": "HotelGUI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-06T22:45:40.54Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
